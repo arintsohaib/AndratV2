@@ -1,0 +1,13 @@
+# Build artifacts (regenerable via ./build.sh)
+build/
+
+# Server runtime data
+server/uploads/*
+!server/uploads/.gitkeep
+__pycache__/
+*.pyc
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
